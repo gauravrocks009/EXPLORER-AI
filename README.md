@@ -1,18 +1,12 @@
-# EXPLORER-AI
-Add ChatGPT, Claude, and Gemini to the Windows File Explorer context menu. Right-click any file and instantly ask AI with a custom prompt.
+# ⬡ Ask ChatGPT — Windows Context Menu Extension
 
-EXPLORER-AI
-Bring AI directly into Windows File Explorer.
+Right-click **any file** → **"⬡ Ask ChatGPT…"**
 
-EXPLORER-AI adds an AI-powered context menu to Windows, allowing you to right-click any file and instantly send it to your favorite AI assistant with a custom prompt.
-Features
-One-Click AI Access
+Type your question, click **Open in ChatGPT** — your prompt + file content is
+**copied to clipboard** and ChatGPT opens in your browser. Just press **Ctrl+V**
+and send. No API key. No cost.
 
-Right-click any file and send it directly to an AI assistant without manually opening websites, uploading files, or copying prompts.
-Multi-AI Support , Choose between:
-ChatGPT
-Claude
-Gemini
+---
 
 ## Requirements
 
@@ -31,6 +25,18 @@ Double-click **`INSTALL.bat`**
 That's it. No API key needed.
 
 ---
+
+## How it works
+
+1. Right-click any file → **"⬡ Ask ChatGPT…"**
+2. A small window opens — type your question
+3. Press **Enter** or click **Open in ChatGPT**
+4. Your prompt + file content is copied to clipboard
+5. ChatGPT opens in your browser
+6. Press **Ctrl + V** → Enter → done!
+
+---
+
 ## Supported files
 
 | Type | What gets sent |
@@ -47,37 +53,3 @@ Double-click `INSTALL.bat` and type `uninstall`, or run:
 ```cmd
 python install.py uninstall
 ```
-
-The last selected AI provider is automatically remembered and becomes the default for future requests. Switch providers directly from the popup menu.
-
-Beautiful Native Experience
-Modern glass-inspired interface
-Lightweight and fast
-Designed to feel like a native Windows feature
-Seamlessly integrates with File Explorer
-Automatic Workflow
-Right-click any file
-Select your AI assistant
-Type your prompt
-Press Enter
-
-The selected file is attached automatically and sent to your chosen AI assistant.
-
-No API Keys
-Works with the official web interfaces.
-No Browser Extensions
-No additional browser setup required.
-No Administrator Rights Required
-Installs per-user and integrates directly into Windows Explorer.
-
-
-Why?
-Current workflow:
-Open AI website → Upload file → Wait → Type prompt → Submit
-
-AskChatGPT workflow:
-Right Click → Ask AI
-
-The goal of AskChatGPT is simple:
-
-Make AI feel like a built-in operating system feature rather than a website you have to open. AI should be available anywhere a file exists.
